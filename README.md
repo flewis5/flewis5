@@ -1,10 +1,38 @@
 # Francis Lewis
 
-**IT engineer moving into Modern Workplace engineering** · London, UK
+**I take complicated IT and turn it into something you can click through and understand.** London, UK
 
-I have 8+ years in IT, mostly in 2nd and 3rd line support. I now focus on Microsoft 365, Intune, Entra ID and Azure: building, automating and documenting how devices and users get set up, so it works the same way every time.
+Most IT learning is either a wall of documentation or a video you cannot touch. So I build free browser labs where you do the thing instead of reading about it: plan it, build it, push traffic through it, then get a score and plain-English feedback on what you got wrong. Nothing to install, no cloud account, no bill at the end of the month.
 
-This is where I keep my labs, deployment guides and scripts.
+I have 8+ years in IT, mostly 2nd and 3rd line support, and I now work in Microsoft 365, Intune, Entra ID and Azure. Every lab here came out of a gap I hit myself.
+
+## Who I build these for
+
+- 1st and 2nd line engineers who want to move up but never get their hands on the kit
+- Engineers whose day job covers one slice of IT and who want to understand the rest
+- People changing career into IT who need practice, not more theory
+- Small business owners who want to follow what their IT people are talking about
+
+## The labs
+
+| Lab | What you actually do | Try it |
+| --- | --- | --- |
+| [multicloud-vm-lab](https://github.com/flewis5/multicloud-vm-lab) | Deploy your first virtual machines on Azure, Google Cloud and AWS. Pick the size by workload, build it in both the portal and the CLI, and compare UK and US running costs. | [Open the lab](https://flewis5.github.io/multicloud-vm-lab/) |
+| [network-lab](https://github.com/flewis5/network-lab) | Design, build and secure real business networks, from a phone repair shop to a hospital. Set up the VLANs, Wi-Fi and firewall, send test traffic through, and get scored with findings in plain English. | [Open the lab](https://github.com/flewis5/network-lab) |
+| [netsim-lab](https://github.com/flewis5/netsim-lab) | Networking fundamentals through simulations of real scenarios, for anyone whose job gives them little hands-on networking time. | [Open the lab](https://flewis5.github.io/netsim-lab/) |
+
+## From the day job
+
+Short, working examples rather than tutorials.
+
+| Repo | What it is |
+| --- | --- |
+| [intune-macos-wallpaper-deployment](https://github.com/flewis5/intune-macos-wallpaper-deployment) | Pushing desktop wallpapers to macOS devices through Intune, with the setup written out step by step |
+| [AVD-Deployment](https://github.com/flewis5/AVD-Deployment) | ARM template and parameters for deploying Azure Virtual Desktop session host VMs |
+
+## In the works
+
+A Nexthink digital employee experience lab: build Nexthink from the ground up, simulate a 200-device fleet and its DEX score, fix devices safely and learn NQL. Plus an AVD and Citrix lab.
 
 ## What I work with
 
@@ -25,16 +53,6 @@ This is where I keep my labs, deployment guides and scripts.
 | In progress | MD-102 Endpoint Administrator |
 | In progress | MS-102 Microsoft 365 Administrator |
 
-## Projects worth a look
+## Found a lab useful, or got stuck?
 
-| Project | What it does |
-| --- | --- |
-| [multicloud-vm-lab](https://github.com/flewis5/multicloud-vm-lab) | Deploy your first VMs on Azure, Google Cloud and AWS: plan by workload, build in the portal and the CLI, compare UK and US costs. [Open the lab](https://flewis5.github.io/multicloud-vm-lab/) |
-| [network-lab](https://github.com/flewis5/network-lab) | Design, build and secure business networks in the browser, send test traffic through them and get a score with plain-English findings |
-| [netsim-lab](https://github.com/flewis5/netsim-lab) | Networking fundamentals through simulations of real scenarios, for anyone whose job gives them little hands-on networking. [Open the lab](https://flewis5.github.io/netsim-lab/) |
-| [intune-macos-wallpaper-deployment](https://github.com/flewis5/intune-macos-wallpaper-deployment) | Pushes desktop wallpapers to macOS devices through Intune, with step by step setup |
-| [AVD-Deployment](https://github.com/flewis5/AVD-Deployment) | ARM template and parameters for deploying Azure Virtual Desktop session host VMs |
-
-## What I am working on now
-
-Studying for MD-102 and MS-102, and building out a Nexthink digital employee experience lab.
+Open an issue on the repo. If something in a lab is confusing, that is the lab's fault and I want to know.

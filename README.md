@@ -29,11 +29,12 @@ This is where I keep my labs, deployment guides and scripts.
 
 | Project | What it does |
 | --- | --- |
-| [AVD-Deployment](https://github.com/flewis5/AVD-Deployment) | Deploying Azure Virtual Desktop |
-| [azure-winsrv2022-golden-image](https://github.com/flewis5/azure-winsrv2022-golden-image) | Builds a golden image for Windows Server 2022 Datacenter in Azure |
+| [multicloud-vm-lab](https://github.com/flewis5/multicloud-vm-lab) | Deploy your first VMs on Azure, Google Cloud and AWS: plan by workload, build in the portal and the CLI, compare UK and US costs. [Open the lab](https://flewis5.github.io/multicloud-vm-lab/) |
+| [network-lab](https://github.com/flewis5/network-lab) | Design, build and secure business networks in the browser, send test traffic through them and get a score with plain-English findings |
+| [netsim-lab](https://github.com/flewis5/netsim-lab) | Networking fundamentals through simulations of real scenarios, for anyone whose job gives them little hands-on networking. [Open the lab](https://flewis5.github.io/netsim-lab/) |
 | [intune-macos-wallpaper-deployment](https://github.com/flewis5/intune-macos-wallpaper-deployment) | Pushes desktop wallpapers to macOS devices through Intune, with step by step setup |
-| [network-lab](https://github.com/flewis5/network-lab) | My networking lab, where I practise the fundamentals |
+| [AVD-Deployment](https://github.com/flewis5/AVD-Deployment) | ARM template and parameters for deploying Azure Virtual Desktop session host VMs |
 
 ## What I am working on now
 
-Studying for MD-102 and MS-102, and writing a beginner's guide to deploying VMs on Azure, Google Cloud and AWS.
+Studying for MD-102 and MS-102, and building out a Nexthink digital employee experience lab.

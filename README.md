@@ -1,17 +1,24 @@
 # Francis Lewis
 
-**I take complicated IT and turn it into something you can click through and understand.** London, UK
+**I take complicated IT and turn it into something you can click through and understand, whatever your role.** London, UK
 
-Most IT learning is either a wall of documentation or a video you cannot touch. So I build free browser labs where you do the thing instead of reading about it: plan it, build it, push traffic through it, then get a score and plain-English feedback on what you got wrong. Nothing to install, no cloud account, no bill at the end of the month.
+Most IT learning is either a wall of documentation or a video you cannot touch. And plenty of people work in and around IT without ever getting their hands on the kit: the job does not give them the chance, or the lab costs money they are not going to spend.
+
+So I build free browser labs where you do the thing instead of reading about it. Plan it, build it, push traffic through it, then get a score and plain-English feedback on what you got wrong. Nothing to install, no cloud account, no bill at the end of the month, and no assumption that you already know the jargon.
 
 I have 8+ years in IT, mostly 2nd and 3rd line support, and I now work in Microsoft 365, Intune, Entra ID and Azure. Every lab here came out of a gap I hit myself.
 
-## Who I build these for
+## Who these are for
 
-- 1st and 2nd line engineers who want to move up but never get their hands on the kit
-- Engineers whose day job covers one slice of IT and who want to understand the rest
-- People changing career into IT who need practice, not more theory
-- Small business owners who want to follow what their IT people are talking about
+Anyone who wants to understand how IT actually fits together, whatever their job title:
+
+- Service desk and 1st line, who want to understand what sits behind the tickets they pass on
+- Engineers whose role covers one slice of IT and who rarely touch the rest
+- People in roles around IT (project, procurement, operations, account management) who need to follow what the technical team is saying
+- People moving into IT who need practice rather than more theory
+- Business owners and managers who want to understand what they are paying for
+
+No experience assumed. If a lab loses you, that is the lab's fault, not yours.
 
 ## The labs
 
@@ -53,6 +60,6 @@ A Nexthink digital employee experience lab: build Nexthink from the ground up, s
 | In progress | MD-102 Endpoint Administrator |
 | In progress | MS-102 Microsoft 365 Administrator |
 
-## Found a lab useful, or got stuck?
+## Got stuck, or found a lab useful?
 
-Open an issue on the repo. If something in a lab is confusing, that is the lab's fault and I want to know.
+Open an issue on the repo. If something in a lab is confusing, I want to know, because that is the part I need to fix.

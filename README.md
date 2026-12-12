@@ -35,7 +35,7 @@ Short, working examples rather than tutorials.
 | Repo | What it is |
 | --- | --- |
 | [intune-macos-wallpaper-deployment](https://github.com/flewis5/intune-macos-wallpaper-deployment) | Pushing desktop wallpapers to macOS devices through Intune, with the setup written out step by step |
-| [AVD-Deployment](https://github.com/flewis5/AVD-Deployment) | ARM template and parameters for deploying Azure Virtual Desktop session host VMs |
+| [VM-Deployment](https://github.com/flewis5/AVD-Deployment) | ARM template and parameters for deploying Azure Virtual Desktop session host VMs |
 
 ## In the works
 
